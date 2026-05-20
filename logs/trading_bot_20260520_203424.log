@@ -1,0 +1,5 @@
+2026-05-20 20:34:24 | DEBUG    | trading_bot.client | Creating Binance Futures Testnet client …
+2026-05-20 20:34:25 | INFO     | trading_bot.client | Binance Futures Testnet client ready.
+2026-05-20 20:34:25 | DEBUG    | trading_bot.client | Testnet ping successful.
+2026-05-20 20:34:25 | DEBUG    | trading_bot.orders | [REQUEST] MARKET order | params: {'symbol': 'BTCUSDT', 'side': 'BUY', 'quantity': 0.01}
+2026-05-20 20:34:26 | ERROR    | trading_bot.orders | [API ERROR] MARKET order failed — code=-2015, message=Invalid API-key, IP, or permissions for action

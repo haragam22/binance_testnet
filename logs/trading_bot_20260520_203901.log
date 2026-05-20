@@ -1,0 +1,5 @@
+2026-05-20 20:39:01 | DEBUG    | trading_bot.client | Creating Binance Futures Testnet client …
+2026-05-20 20:39:01 | INFO     | trading_bot.client | Binance Futures Testnet client ready.
+2026-05-20 20:39:02 | DEBUG    | trading_bot.client | Testnet ping successful.
+2026-05-20 20:39:02 | DEBUG    | trading_bot.orders | [REQUEST] MARKET order | params: {'symbol': 'BTCUSDT', 'side': 'BUY', 'quantity': 0.01}
+2026-05-20 20:39:02 | ERROR    | trading_bot.orders | [API ERROR] MARKET order failed — code=-1021, message=Timestamp for this request was 1000ms ahead of the server's time.

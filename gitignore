@@ -1,0 +1,14 @@
+# Environment variables — NEVER commit your real keys
+.env
+
+# Logs (the task asks you to submit sample logs separately)
+logs/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+.venv/
+venv/

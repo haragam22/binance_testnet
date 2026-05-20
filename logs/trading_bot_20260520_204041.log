@@ -1,0 +1,7 @@
+2026-05-20 20:40:41 | DEBUG    | trading_bot.client | Creating Binance Futures Testnet client …
+2026-05-20 20:40:42 | INFO     | trading_bot.client | Binance Futures Testnet client ready.
+2026-05-20 20:40:42 | DEBUG    | trading_bot.client | Testnet ping successful.
+2026-05-20 20:40:42 | DEBUG    | trading_bot.orders | [REQUEST] MARKET order | params: {'symbol': 'BTCUSDT', 'side': 'BUY', 'quantity': 0.01}
+2026-05-20 20:40:42 | DEBUG    | trading_bot.orders | [RESPONSE] {'orderId': 13168362591, 'symbol': 'BTCUSDT', 'status': 'NEW', 'clientOrderId': 'VaogewTuecFPi7gp6j3u9K', 'price': '0.00', 'avgPrice': '0.00', 'origQty': '0.0100', 'executedQty': '0.0000', 'cumQty': '0.0000', 'cumQuote': '0.000000', 'timeInForce': 'GTC', 'type': 'MARKET', 'reduceOnly': False, 'closePosition': False, 'side': 'BUY', 'positionSide': 'BOTH', 'stopPrice': '0.00', 'workingType': 'CONTRACT_PRICE', 'priceProtect': False, 'origType': 'MARKET', 'priceMatch': 'NONE', 'selfTradePreventionMode': 'EXPIRE_MAKER', 'goodTillDate': 0, 'updateTime': 1779289842881}
+2026-05-20 20:40:42 | INFO     | trading_bot.orders | MARKET order placed | orderId=13168362591 | status=NEW
+2026-05-20 20:40:42 | INFO     | trading_bot | Order placed successfully. orderId=13168362591
